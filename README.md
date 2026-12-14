@@ -17,5 +17,5 @@ Acest formular este demonstrativ și nu trimite date către un server real.
 
 ## Surse și stadiul proiectului
 
-- **Sursa imaginii:** fotografie proprie realizată pe pârtia de schi (`imagini/atelier.jpg`).
+- **Sursa imaginii:** arhivă personală (imagini/atelier.jpg).
 - **Probleme nerezolvate / pași următori:** site-ul conține momentan doar struct
